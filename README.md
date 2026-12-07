@@ -11,12 +11,8 @@ Solana engineer. I write Rust and TypeScript.
 ## Projects
 
 - [solana-base-app](https://github.com/UjjwalGupta49/solana-base-app): Solana starter kit for React and Next.js (wallet connection, transactions, Solana Pay). `npx solana-base-app react my-app`
-<!-- SLOT: add once public
 - [solana-tx-sender](https://github.com/UjjwalGupta49/solana-tx-sender): sends signed transactions straight to leader TPUs over QUIC and compares landing with plain RPC (Rust, Next.js)
--->
-<!-- SLOT: add once public
 - [meteora-dlmm-agent](https://github.com/UjjwalGupta49/meteora-dlmm-agent): liquidity agent for Meteora DLMM, built with Hermes Agent and the Meteora SDK
--->
 
 ## Open source contributions
 
