@@ -1,6 +1,6 @@
 # Ujjwal Gupta
 
-Solana engineer. I write Rust and TypeScript.
+Bring dreams to life.
 
 ## Work
 
